@@ -1,0 +1,5 @@
+{
+  "name": "Super Mario Web",
+  "description": "A classic side-scrolling platformer inspired by Super Mario, built with React and HTML5 Canvas.",
+  "requestFramePermissions": []
+}
